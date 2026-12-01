@@ -1,5 +1,20 @@
 [
     {
+        "name":"GKod",
+        "description": "GKod turns a request, a sketch or a photo into a 3D-printable part as editable OpenSCAD code. It runs my own fine-tuned model (Qwen2.5-Coder-1.5B, trained with LoRA on a MacBook): on a held-out dev set, exactly-right parts went from 10% to 24.5% and printable parts from 40% to 82.5%. The site compiles, previews, checks and slices every part in the browser.",
+        "img":"/images/GKod.png",
+        "tech_used":[
+            "LoRA",
+            "MLX",
+            "FastAPI",
+            "pgvector",
+            "React",
+            "TypeScript"
+        ],
+        "git_Link":"https://github.com/shriyamgera/gkod",
+        "link":"https://shriyamgera.github.io/gkod/"
+    },
+    {
         "name":"Roomer",
         "description": "Roomer: A comprehensive platform designed to help students find the perfect PGs, hostels, and flats with ease. It features advanced search filters, wishlist management, secure authentication,making the process of finding accommodation simple and efficient.",
         "img":"/images/Roomer.png",
