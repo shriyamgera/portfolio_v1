@@ -27,7 +27,7 @@ export const AboutMe = () => {
             <li><span className='text-primary'>&#9656;</span> Python</li>
             <li><span className='text-primary'>&#9656;</span> FastAPI</li>
             <li><span className='text-primary'>&#9656;</span> PostgreSQL + pgvector</li>
-            <li><span className='text-primary'>&#9656;</span> LLM fine-tuning (LoRA, MLX)</li>
+            <li><span className='text-primary'>&#9656;</span> Fine-tuning (LoRA, MLX)</li>
             <li><span className='text-primary'>&#9656;</span> RAG</li>
             <li><span className='text-primary'>&#9656;</span> Playwright</li>
             <li><span className='text-primary'>&#9656;</span> Docker</li>
