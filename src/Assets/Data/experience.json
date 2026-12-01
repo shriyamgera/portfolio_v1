@@ -2,13 +2,13 @@
   {
     "j_no": 1,
     "name": "Belzabar Software Design India Pvt. Ltd.",
-    "position": "Software Engineer",
+    "position": "Software Engineer (Dev & QA)",
     "time_period": "Feb 2025 - Present",
     "location": "Delhi, India",
     "description": [
-      "Built and extended no-code/low-code workflows using React.js for custom UI components and business logic.",
-      "Integrated RESTful APIs and managed client-side data flows for production-ready features.",
-      "Collaborated with cross-functional teams to deliver scalable and maintainable frontend solutions."
+      "Built backend logic for a visual code-flow platform; faster SDLC through Claude Code workflows.",
+      "Automated 90% of system workflows with modular, reusable skills, cutting manual work.",
+      "Built UI and API test automation (Playwright, Postman, Mabl) with layered assertions."
     ]
   },
   {
