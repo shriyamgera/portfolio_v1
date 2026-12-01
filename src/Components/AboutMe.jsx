@@ -12,11 +12,11 @@ export const AboutMe = () => {
         <div  className='flex mt-8 flex-col lg:flex-row gap-12 items-center'>
             <div className=' max-w-[540px]'>
             <p>
-        Hello! I'm a passionate and detail-oriented web developer with a flair for crafting engaging and responsive websites. With a strong foundation in front-end technologies like 
-        <span className='text-primary'> HTML, CSS, and JavaScript</span>, coupled with expertise in popular frameworks and libraries, I specialize in creating seamless user experiences.
-        <br/> <br/> Whether it's building visually appealing interfaces or optimizing back-end functionality, I am dedicated to delivering 
-        <span className='text-primary'> high-quality, performance-driven web solutions.</span> <br/><br/> I thrive on staying up-to-date with the latest industry trends and technologies to ensure that the websites I develop not only meet but 
-        <span className='text-primary'> exceed modern standards</span>. Let's collaborate to turn your web development vision into a reality!<br/><br/>
+        Hello! I'm a <span className='text-primary'>software engineer</span> in Delhi who likes building things end to end and making sure they work.
+        At Belzabar I build backend logic for a visual code-flow platform and the UI and API test automation around it, with
+        <span className='text-primary'> Playwright, Postman and Mabl</span>.
+        <br/><br/> Before that I spent about 2.5 years building <span className='text-primary'>React and React Native</span> apps: a point-of-sale app, an AI itinerary planner, and faster, leaner front ends.
+        <br/><br/> Lately I've been going deeper into applied AI. For GKod I <span className='text-primary'>fine-tuned my own small code model</span> on a laptop and built the whole app around it, with evals, RAG and CI. I'm looking for a team where I can own features from idea to production.<br/><br/>
         Here are a few technologies I've been working with recently:
 
         <ul className='grid grid-cols-2 gap-1 font-mono mt-4'>
