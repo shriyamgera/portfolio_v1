@@ -2,13 +2,13 @@
   {
     "j_no": 1,
     "name": "Belzabar Software Design India Pvt. Ltd.",
-    "position": "Software Engineer (Dev & QA)",
+    "position": "Software Engineer",
     "time_period": "Feb 2025 - Present",
     "location": "Delhi, India",
     "description": [
-      "Built backend logic for a visual code-flow platform; faster SDLC through Claude Code workflows.",
-      "Automated 90% of system workflows with modular, reusable skills, cutting manual work.",
-      "Built UI and API test automation (Playwright, Postman, Mabl) with layered assertions."
+      "Built backend features in Node.js, Python and MySQL.",
+      "Built reusable Claude Code skills that automate about 90% of the team's dev and full testing pipeline.",
+      "Built UI and API test automation (Playwright, Postman, Mabl) with layered assertions, run in the dev pipeline."
     ]
   },
   {

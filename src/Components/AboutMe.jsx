@@ -12,8 +12,8 @@ export const AboutMe = () => {
         <div  className='flex mt-8 flex-col lg:flex-row gap-12 items-center'>
             <div className=' max-w-[540px]'>
             <p>
-        Hello! I'm a <span className='text-primary'>software engineer</span> in Delhi who likes building things end to end and making sure they work.
-        At Belzabar I build backend logic for a visual code-flow platform and the UI and API test automation around it, with
+        Hello! I'm a <span className='text-primary'>software engineer</span> in Faridabad, India who likes building things end to end and making sure they work.
+        At Belzabar I build backend features in Node.js, Python and MySQL, and UI and API test automation with
         <span className='text-primary'> Playwright, Postman and Mabl</span>.
         <br/><br/> Before that I spent about 2.5 years building <span className='text-primary'>React and React Native</span> apps: a point-of-sale app, an AI itinerary planner, and faster, leaner front ends.
         <br/><br/> Lately I've been going deeper into applied AI. For GKod I <span className='text-primary'>fine-tuned my own small code model</span> on a laptop and built the whole app around it, with evals, RAG and CI. I'm looking for a team where I can own features from idea to production.<br/><br/>
